@@ -41,10 +41,16 @@
       .scroll-word-reveal__heading .w{will-change:opacity}
 
       .enter-wrap{
-        margin-top:56px;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(16px);
-        transition:opacity .6s ease,transform .6s ease,visibility 0s linear .6s;
+        margin-top:56px;opacity:0;pointer-events:none;transform:translateY(16px);
+        transition:opacity .6s ease,transform .6s ease;
       }
-      .enter-wrap.is-visible{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0);transition:opacity .6s ease,transform .6s ease,visibility 0s}
+      .enter-wrap.is-visible{opacity:1;pointer-events:auto;transform:translateY(0);transition:opacity .6s ease,transform .6s ease}
+      /* Keyboard path: the button stays in the tab order while the scroll
+         reveal is still running, and focusing it reveals it, so keyboard
+         users reach Enter without scrolling the reveal first. Mouse users
+         are unaffected: pointer events stay off until the reveal finishes
+         or the button is focused. */
+      .enter-wrap:focus-within{opacity:1;pointer-events:auto;transform:translateY(0)}
       .enter-btn{
         appearance:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:10px;
         background:var(--foreground);color:var(--background);

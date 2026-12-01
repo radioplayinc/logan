@@ -29,7 +29,7 @@ footer a{color:var(--foreground)}
 <a class="skip-link" href="#main">Skip to main content</a>
 <header><a class="brand" href="index.html">Logan</a><a href="index.html">Back to home</a></header>
 <main id="main">
-<p class="meta">Effective: November 23, 2026. Last updated: November 23, 2026.</p>
+<p class="meta">Effective: November 23, 2026. Last updated: December 1, 2026.</p>
 <h1>Accessibility Statement</h1>
 
 <p>Logan wants this site to be usable by everyone, including people who use a keyboard, a screen reader, or other assistive technology.</p>
@@ -43,12 +43,12 @@ footer a{color:var(--foreground)}
 <li>The site supports light and dark color schemes from the visitor's system setting.</li>
 <li>The demo message form and the create-load form use labeled inputs.</li>
 <li>A skip link has been added at the top of the home page, so keyboard users can jump to the main content.</li>
+<li>The Enter button has a direct keyboard path: it stays in the tab order while the scroll reveal is still running, and focusing it reveals it, so keyboard users do not have to scroll through the reveal to reach it.</li>
 <li>There is no video or audio on this site, so no captions or transcript are needed today.</li>
 </ul>
 <h2>3. Known issues we are fixing</h2>
 <ul>
 <li><strong>Contrast needs a measured check.</strong> Light text on the dark Dispatch panel, dark text on the light Drivers panel, and muted text throughout have not been measured against WCAG contrast ratios yet. We will test and darken text or backgrounds where it fails.</li>
-<li><strong>The Enter button is hidden until the scroll reveal finishes.</strong> It appears only at scroll progress 0.98. Keyboard users must scroll through the reveal to reach it, and the reveal itself is driven by scrolling. We will review a direct keyboard path to Enter.</li>
 <li><strong>Single-page demo navigation.</strong> Dispatch and Drivers are views inside one page, with no separate URLs. That makes it harder to share or return to a section, and harder for some assistive tools to track where you are. We will review this when the real service launches.</li>
 <li><strong>Demo dashboards are heavily visual.</strong> The folder grid, dock, and simulated map rely on icons and position. Screen reader labels exist on the main panels, but the folder and section flows have not had a full screen reader pass yet.</li>
 </ul>
